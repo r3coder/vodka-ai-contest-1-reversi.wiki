@@ -111,7 +111,7 @@
 
 `pos` 값에 따른 방향은 다음과 같습니다.
 
-![GetDirectionPositions](.\Resources\GetDirectionPositions.png)
+![GetDirectionPositions](https://github.com/r3coder/vodka-ai-contest-1-reversi/blob/master/Resources/GetDirectionPositions.png)
 
 입력값
 
