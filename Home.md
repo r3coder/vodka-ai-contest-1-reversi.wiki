@@ -169,4 +169,9 @@ AI Agent는 다음과 같은 세 함수를 담고 있어야 알고리즘 상에�
 
 성능을 상대적으로 측정하기 위한 코드로서, 단순한 반복문을 담고 있습니다.
 
-이 파일을 중계용 컴퓨터에서 실행한 결과를 위에 첨부합니다.
+이 파일을 중계용 컴퓨터에서 실행한 결과는 다음과 같습니다.
+```
+For loop 1000000 times 0.092637s
+Shuffle and sort 200000 Elements 0.144050s
+1000 by 1000 Matrix Multiplication 50 times with generation 4.391819s
+```
