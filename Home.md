@@ -192,3 +192,6 @@ For loop 1000000 times 0.092637s
 Shuffle and sort 200000 Elements 0.144050s
 1000 by 1000 Matrix Multiplication 50 times with generation 4.391819s
 ```
+
+## 기타 팁
+만일 자기 코드가 어디서 에러가 났는지 쉽게 확인하고 싶다면, `GUIContest.py`에서 자신의 코드가 실행되는 구문 `VAR.player[i].Initialize(VAR.game, i)`, `pp = VAR.player[g].NextMove(VAR.game, g)`, `VAR.player[i].Finish(VAR.game, i)` 가 포함된 try-except 구문을 주석처리하고, 코드 실행 부분만 남겨서 테스트를 해 보세요!
